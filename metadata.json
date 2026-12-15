@@ -1,0 +1,6 @@
+{
+  "name": "Bill Checker",
+  "description": "Reconcile mobile-banking payment screenshots against bank statements and invoices, flag mismatches, and export Excel audit reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
